@@ -1,27 +1,12 @@
+<h1 align="center">Hi 👋, I'm Irfan Ullah Subhani</h1>
+<h3 align="center">BS Computer Science Student | University of Agriculture Peshawar</h3>
 
-# Hi, I'm Irfan Ullah Subhani 👋
+<h3 align="left">Connect with me:</h3>
+<p align="left">
+<a href="https://linkedin.com/in/irfan ullah subhani" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="irfan ullah subhani" height="30" width="40" /></a>
+<a href="https://fb.com/irfan ullah subhani" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="irfan ullah subhani" height="30" width="40" /></a>
+<a href="https://instagram.com/irfan_ullah_subhani" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="irfan_ullah_subhani" height="30" width="40" /></a>
+</p>
 
-### BS Computer Science Student | University of Agriculture Peshawar
-
-I'm a Computer Science student interested in technology, software development, and practical problem-solving.
-
-### About Me
-- 🎓 BS Computer Science Student
-- 🏫 University of Agriculture Peshawar
-- 💻 Interested in Software Development and IoT
-- 🌱 Currently improving my programming and technical skills
-- 🎯 Aspiring Master's student through a fully funded scholarship
-
-### Technical Interests
-- Python
-- C/C++
-- HTML & CSS
-- Arduino
-- ESP32 & IoT
-- Git & GitHub
-
-### Projects
-Coming Soon! 🚀
-
-### Connect With Me
-- LinkedIn: Add your LinkedIn profile URL here
+<h3 align="left">Languages and Tools:</h3>
+<p align="left"> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://cloud.google.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="gcp" width="40" height="40"/> </a> <a href="https://www.adobe.com/in/products/illustrator.html" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/adobe_illustrator/adobe_illustrator-icon.svg" alt="illustrator" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.microsoft.com/en-us/sql-server" target="_blank" rel="noreferrer"> <img src="https://www.svgrepo.com/show/303229/microsoft-sql-server-logo.svg" alt="mssql" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> </p>
